@@ -52,7 +52,7 @@ function fillDemo() {
       <Banner :success="success" :error="failure" />
 
       <FormField label="Email" :error="errors.email" required>
-        <input v-model="form.email" type="email" required placeholder="name@example.com" class="input" :class="{ 'input-error': errors.email }" @input="delete errors.email" />
+        <input v-model="form.email" type="email" required placeholder="name@gmail.com" class="input" :class="{ 'input-error': errors.email }" @input="delete errors.email" />
       </FormField>
 
       <FormField label="Password" :error="errors.password" required>

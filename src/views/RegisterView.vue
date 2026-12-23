@@ -80,16 +80,16 @@ function submit() {
       <Banner :success="success" />
 
       <FormField label="Full Name" :error="errors.fullName" required>
-        <input v-model="form.fullName" type="text" required placeholder="Sok Dara" class="input" :class="{ 'input-error': errors.fullName }" @input="clearError('fullName')" />
+        <input v-model="form.fullName" type="text" required placeholder="Full name" class="input" :class="{ 'input-error': errors.fullName }" @input="clearError('fullName')" />
       </FormField>
 
       <FormField label="Email" :error="errors.email" required>
-        <input v-model="form.email" type="email" required placeholder="name@example.com" class="input" :class="{ 'input-error': errors.email }" @input="clearError('email')" />
+        <input v-model="form.email" type="email" required placeholder="name@gmail.com" class="input" :class="{ 'input-error': errors.email }" @input="clearError('email')" />
       </FormField>
 
       <FormField label="Password" :error="errors.password" required>
         <div class="relative">
-          <input v-model="form.password" :type="showPassword ? 'text' : 'password'" required placeholder="At least 6 characters" class="input pr-12" :class="{ 'input-error': errors.password }" @input="clearError('password')" />
+          <input v-model="form.password" :type="showPassword ? 'text' : 'password'" required placeholder="Your Password" class="input pr-12" :class="{ 'input-error': errors.password }" @input="clearError('password')" />
           <button type="button" class="absolute right-3 top-1/2 -translate-y-1/2 cursor-pointer text-ink/50 hover:text-champagne" @click="showPassword = !showPassword">
             {{ showPassword ? '🙈' : '👁️' }}
           </button>
